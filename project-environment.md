@@ -1,4 +1,5 @@
-
+## Required Libaray for python 3 
+```
 autopep8==1.4.3
 backcall==0.1.0
 bleach==3.1.0
@@ -69,4 +70,5 @@ traitlets==4.3.2
 wcwidth==0.1.7
 webencodings==0.5.1
 widgetsnbextension==3.4.2
+```
 
